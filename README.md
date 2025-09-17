@@ -48,58 +48,6 @@ Use any SPICE-compatible tool (**LTspice / PSpice / Multisim / PSIM**).
 
 ---
 
-## ✅ How to Use This Repo
-
-1. Put your **report** at `report/EVT_Project.pdf`.
-2. Add **schematic/waveform images** under `images/`.
-3. (Optional) Add raw **simulator files** under `sim/`.
-4. Update this README with **actual component values** you used.
-
-```bash
-git add .
-git commit -m "Add EV wireless charging LC resonant project (report, images, notes)"
-git push
-```
-
----
-
-## 🌐 Publish Docs with GitHub Pages
-
-1. Create `docs/index.md` and paste the Overview + Simulation steps (or simply copy this README):
-   ```bash
-   mkdir -p docs
-   cp README.md docs/index.md
-   git add docs/index.md
-   git commit -m "Publish docs site"
-   git push
-   ```
-2. On GitHub: **Settings → Pages → Build and deployment**  
-   **Source:** *Deploy from a branch* · **Branch:** `main` · **Folder:** `/docs` → **Save`**  
-3. Your site will be live at: `https://<your-username>.github.io/<repo-name>/`
-
----
-
-## ⬆️ Uploading Files (quick options)
-
-### A) Web (no tools)
-- Open your repo → **Add file ▾ → Upload files** → drag‑drop folders like `report/`, `images/`, `sim/` → **Commit changes**.  
-- Browser uploads fail above **100 MB**.
-
-### B) Command line (recommended for many/binary files)
-```bash
-# in your project folder
-git init
-git lfs install
-git lfs track "*.opj" "*.dsn" "*.asc" "*.bmp" "*.png" "*.bin"
-git add .gitattributes .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<repo-name>.git
-git push -u origin main
-```
-
----
-
 ## 📄 License & Acknowledgements
 
 - Add a license (MIT recommended for docs/sims).  
@@ -107,6 +55,4 @@ git push -u origin main
 
 ---
 
-## 📬 Contact
 
-For clarifications or collaboration, open an **Issue** in this repository.
